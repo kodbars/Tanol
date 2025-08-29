@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Tanol2.Client.props" />
+</Project>

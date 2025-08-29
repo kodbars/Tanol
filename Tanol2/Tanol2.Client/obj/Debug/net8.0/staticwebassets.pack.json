@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Rider_Project\\Tanol2\\Tanol2\\Tanol2.Client\\bin\\Debug\\net8.0\\wwwroot\\_framework\\blazor.webassembly.js",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js"
+    },
+    {
+      "Id": "D:\\Rider_Project\\Tanol2\\Tanol2\\Tanol2.Client\\obj\\Debug\\net8.0\\compressed\\1mdl0okyyo.gz",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js.gz"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Tanol2.Client.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Tanol2.Client.props",
+      "PackagePath": "build\\Tanol2.Client.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Tanol2.Client.props",
+      "PackagePath": "buildMultiTargeting\\Tanol2.Client.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Tanol2.Client.props",
+      "PackagePath": "buildTransitive\\Tanol2.Client.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
